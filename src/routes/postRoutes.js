@@ -2,8 +2,8 @@ const express = require("express");
 
 const router = express.Router();
 
-router.get("/", (req, res) => {
-    res.json("Ruta Publicaciones funcionando");
-});
+const postController = require("../controllers/postController");
+
+router.get("/", postController.getAll);
 
 module.exports = router;
