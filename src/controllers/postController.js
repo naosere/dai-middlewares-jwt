@@ -12,7 +12,7 @@ class PostController {
 
         } catch (error) {
 
-    console.error("ERROR:");
+    console.error(error);
 
     console.error(error);
 
